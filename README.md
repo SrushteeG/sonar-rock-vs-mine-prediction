@@ -10,7 +10,7 @@ The model is trained using the SONAR dataset and implemented in Python using Log
 
 
 
-\\## Project Objective
+\## Project Objective
 
 
 
@@ -28,7 +28,7 @@ This type of prediction can be useful in underwater object detection and defense
 
 
 
-\\## Technologies Used
+\## Technologies Used
 
 
 
@@ -46,7 +46,7 @@ This type of prediction can be useful in underwater object detection and defense
 
 
 
-\\## Dataset
+\## Dataset
 
 
 
@@ -78,7 +78,7 @@ Dataset size:
 
 
 
-\\## ML Workflow
+\## ML Workflow
 
 
 
@@ -100,7 +100,7 @@ Dataset size:
 
 
 
-\\## Model Used
+\## Model Used
 
 
 
@@ -108,7 +108,7 @@ Logistic Regression is used because it is simple, efficient, and suitable for bi
 
 
 
-\\## Accuracy
+\## Accuracy
 
 
 
@@ -118,7 +118,7 @@ Testing Accuracy: 76.19%
 
 
 
-\\## Output Example
+\## Output Example
 
 
 
